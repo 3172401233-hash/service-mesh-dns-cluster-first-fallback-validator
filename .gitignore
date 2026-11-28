@@ -39,6 +39,10 @@ build/Release
 
 # Dependency directories
 node_modules/
+
+# Local state-machine cache output
+data/
+*.cache.json
 jspm_packages/
 
 # Snowpack dependency directory (https://snowpack.dev/)

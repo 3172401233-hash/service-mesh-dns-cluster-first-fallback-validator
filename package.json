@@ -1,0 +1,14 @@
+{
+  "name": "service-mesh-dns-cluster-first-fallback-validator",
+  "version": "1.0.0",
+  "description": "服务网格 DNS cluster-first 解析与跨集群回退状态机（纯模拟，不发送真实 DNS 查询）",
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
